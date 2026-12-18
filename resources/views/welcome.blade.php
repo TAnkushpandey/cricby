@@ -5,9 +5,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>
-      CricBy
-    </title>
+    <title> CricBy </title>
     <link href="{{ asset('frontend/forntend_cs/css/bootstrap.min.css') }}" rel="stylesheet">
     <link href="{{ asset('frontend/forntend_cs/fonts/css/fontawesome.min.css') }}" rel="stylesheet">
     <link href="{{ asset('frontend/forntend_cs/fonts/css/brands.min.css') }}" rel="stylesheet" />
@@ -1280,7 +1278,7 @@
 
     <section id="schedule" class="pt-2 pb-3">
       <div class="container-xl">
-        <div class="row schedule1">
+        <!-- <div class="row schedule1">
           <div class="col-md-12">
             <ul class="mb-0 d-flex flex-wrap font_12">
               <li class="me-2 mt-1 mb-1">
@@ -1320,7 +1318,7 @@
               </li>
             </ul>
           </div>
-        </div>
+        </div> -->
 
         <div class="row schedule2 mt-4">
           <div class="col-md-9">
@@ -2186,7 +2184,7 @@
 
               <!-- START T20I-Cricket -->
               <div class="story row rounded_10 mx-0 border pt-3  bg-white mt-4">
-                <b class="font_14 px-3"> -T20I-Cricket- <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
+                <b class="font_14 px-3"> T20I-Cricket <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
                 <!--<b class="fs-2 d-block mb-3"> Match Coverage <a class="col_blue float-end" href="news_detail.html">See all</a></b> </b>-->
                 <hr class="mt-2 mb-0">
                 
@@ -2314,7 +2312,7 @@
 
               <!-- START ODI-Cricket -->
               <div class="story row rounded_10 mx-0 border pt-3  bg-white mt-4">
-                <b class="font_14 px-3"> -ODI-Cricket- <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
+                <b class="font_14 px-3"> ODI-Cricket <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
                 <!--<b class="fs-2 d-block mb-3"> Match Coverage <a class="col_blue float-end" href="news_detail.html">See all</a></b> </b>-->
                 <hr class="mt-2 mb-0">
                 
@@ -2442,7 +2440,7 @@
 
               <!-- START END IPL & WPL -->
               <div class="story row rounded_10 mx-0 border pt-3  bg-white mt-4">
-                <b class="font_14 px-3"> -IPL & WPL- <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
+                <b class="font_14 px-3"> IPL & WPL <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
                 <!--<b class="fs-2 d-block mb-3"> Match Coverage <a class="col_blue float-end" href="news_detail.html">See all</a></b> </b>-->
                 <hr class="mt-2 mb-0">
                 
@@ -2570,7 +2568,7 @@
 
               <!-- START ICC & BCCI -->
               <div class="story row rounded_10 mx-0 border pt-3  bg-white mt-4">
-                <b class="font_14 px-3"> -ICC & BCCI- <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
+                <b class="font_14 px-3"> ICC & BCCI <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
                 <!--<b class="fs-2 d-block mb-3"> Match Coverage <a class="col_blue float-end" href="news_detail.html">See all</a></b> </b>-->
                 <hr class="mt-2 mb-0">
                 
@@ -2698,7 +2696,7 @@
 
               <!-- START World-Cup -->
               <div class="story row rounded_10 mx-0 border pt-3  bg-white mt-4">
-                <b class="font_14 px-3"> -World-Cup- <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
+                <b class="font_14 px-3"> World-Cup <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
                 <!--<b class="fs-2 d-block mb-3"> Match Coverage <a class="col_blue float-end" href="news_detail.html">See all</a></b> </b>-->
                 <hr class="mt-2 mb-0">
                 
@@ -2826,7 +2824,7 @@
 
               <!-- START Test-Cricket -->
               <div class="story row rounded_10 mx-0 border pt-3  bg-white mt-4">
-                <b class="font_14 px-3"> -Test-Cricket- <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
+                <b class="font_14 px-3"> Test-Cricket <a class="col_blue float-end" href="https://cricby.com/news_details">See all</a></b>
                 <!--<b class="fs-2 d-block mb-3"> Match Coverage <a class="col_blue float-end" href="news_detail.html">See all</a></b> </b>-->
                 <hr class="mt-2 mb-0">
                 
@@ -5125,17 +5123,7 @@
                 </div>
               </div> -->
               
-              <!-- START LATEST NEWS - -->
-              <!-- <div class="playlist bg-white rounded_10 pt-3 pb-3 mt-4 border">
-                <b class="font_15 px-3 d-block">
-                  LATEST NEWS
-                </b>
-                <hr class="mt-2 mb-2">
-                
-              </div> -->
-              <!-- END LATEST NEWS -->
-
-               <!-- START On This Day -->
+              <!-- START On This Day -->
               <div class="today bg-white rounded_10 pt-3 pb-3 mt-4 border">
                 <b class="font_15 px-3 d-block">
                   On This Day
@@ -5198,124 +5186,152 @@
               <!-- END On This Day -->
 
               <!-- START Today Matches - -->
-              <!-- <div class="playlist bg-white rounded_10 pt-3 pb-3 mt-4 border">
+              <div class="playlist bg-white rounded_10 pt-2 pb-2 mt-4 border">
                 <b class="font_15 px-3 d-block">
-                  - Today Matches -
+                  Today Matches
                 </b>
                 <hr class="mt-2 mb-2">
-                <ul class="mb-0">
-                  <li>
-                    <a class="d-block p-2 px-3 bg_hover" href="news_detail.html">
-                      Road to Future
-                      <span class="float-end">
-                        (6)
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="d-block p-2 px-3 bg_hover" href="news_detail.html">
-                      TimeOut
-                      <span class="float-end">
-                        (8)
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="d-block p-2 px-3 bg_hover" href="news_detail.html">
-                      TimeOut Hindi
-                      <span class="float-end">
-                        (10)
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="d-block p-2 px-3 bg_hover" href="news_detail.html">
-                      Hindi Videos
-                      <span class="float-end">
-                        (9)
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="d-block p-2 px-3 bg_hover" href="news_detail.html">
-                      ICC Rankings
-                      <span class="float-end">
-                        (7)
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="d-block p-2 px-3 bg_hover" href="news_detail.html">
-                      ICC Rankings
-                      <span class="float-end">
-                        (7)
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="d-block p-2 px-3 bg_hover" href="news_detail.html">
-                      ICC Rankings
-                      <span class="float-end">
-                        (7)
-                      </span>
-                    </a>
-                  </li>
-                  <li>
-                    <a class="d-block p-2 px-3 bg_hover" href="news_detail.html">
-                      ICC Rankings
-                      <span class="float-end">
-                        (7)
-                      </span>
-                    </a>
-                  </li>
-                </ul>
-              </div> -->
+                    <div class="col-md-12">
+                      <div class="story_inner_left pt-2 pb-0">
+                        <ul class="d-flex mb-0">
+                            <li>
+                                <a href="https://cricby.com/news_details">
+                                    <img width="90" style="margin-left: 05px; margin-right: 00px;" class="rounded_10" alt="abc" src="https://cricby.com/assets/forntend/image/3.jpg">
+                                </a>
+                            </li>
+                            
+                            <li class="ms-3">
+                              <span class="fw-bold">
+                                  <a href="https://cricby.com/news_details">ICC rankings: Brook and Rizwan make gains</a>
+                              </span><br>
+                              <span class="font_11" >Dec 16, 2025 
+                                  <i class="fa fa-circle font_4 mx-1 align-middle text-muted"></i> 
+                                  <a href="https://cricby.com/news_details">Ankush Pandy</a> 
+                              </span>
+                                <p>
+                                    <a href="https://cricby.com/news_details"> Inglis and Stoinis stepped  </a>
+                                </p>
+                            </li>
+                        </ul>
+                          
+                        <ul class="d-flex mb-0">
+                            <li>
+                                <a href="https://cricby.com/news_details">
+                                    <img width="90" style="margin-left: 05px; margin-right: 00px;" class="rounded_10" alt="abc" src="https://cricby.com/assets/forntend/image/3.jpg">
+                                </a>
+                            </li>
+                            
+                            <li class="ms-3">
+                              <span class="fw-bold">
+                                  <a href="https://cricby.com/news_details">ICC rankings: Brook and Rizwan make gains</a>
+                              </span><br>
+                              <span class="font_11">Dec 16, 2025 
+                                  <i class="fa fa-circle font_4 mx-1 align-middle text-muted"></i> 
+                                  <a href="https://cricby.com/news_details">Ankush Pandy</a> 
+                              </span>
+                                <p>
+                                    <a href="https://cricby.com/news_details"> Inglis and Stoinis stepped</a>
+                                </p>
+                            </li>
+                        </ul>
+
+                        <ul class="d-flex mb-0">
+                            <li>
+                                <a href="https://cricby.com/news_details">
+                                    <img width="90" style="margin-left: 05px; margin-right: 00px;" class="rounded_10" alt="abc" src="https://cricby.com/assets/forntend/image/3.jpg">
+                                </a>
+                            </li>
+                            
+                            <li class="ms-3">
+                              <span class="fw-bold">
+                                  <a href="https://cricby.com/news_details">ICC rankings: Brook and Rizwan make gains</a>
+                              </span><br>
+                              <span class="font_11">Dec 16, 2025 
+                                  <i class="fa fa-circle font_4 mx-1 align-middle text-muted"></i> 
+                                  <a href="https://cricby.com/news_details">Ankush Pandy</a> 
+                              </span>
+                                <p>
+                                    <a href="https://cricby.com/news_details"> Inglis and Stoinis stepped</a>
+                                </p>
+                            </li>
+                        </ul>
+                        <ul class="d-flex mb-0">
+                            <li>
+                                <a href="https://cricby.com/news_details">
+                                    <img width="90" style="margin-left: 05px; margin-right: 00px;" class="rounded_10" alt="abc" src="https://cricby.com/assets/forntend/image/3.jpg">
+                                </a>
+                            </li>
+                            
+                            <li class="ms-3">
+                              <span class="fw-bold">
+                                  <a href="https://cricby.com/news_details">ICC rankings: Brook and Rizwan make gains</a>
+                              </span><br>
+                              <span class="font_11">Dec 16, 2025 
+                                  <i class="fa fa-circle font_4 mx-1 align-middle text-muted"></i> 
+                                  <a href="https://cricby.com/news_details">Ankush Pandy</a> 
+                              </span>
+                                <p>
+                                    <a href="https://cricby.com/news_details"> Inglis and Stoinis stepped</a>
+                                </p>
+                            </li>
+                        </ul>
+                                        
+                      </div>
+                    </div>
+              </div>
               <!-- END Today Matches - -->
 
 
               <!-- START SCHEDULE Matches - -->
               <div class="playlist bg-white rounded_10 pt-3 pb-3 mt-4 border">
                 <b class="font_15 px-3 d-block">
-                  - SCHEDULE Matches -
+                  Schedule Matches
                 </b>
                 <hr class="mt-2 mb-2">
-                <ul class="mb-0">
+                <ul class="mb-0 ">
                   <li class="d-flex bg_hover p-2 px-3">
                     <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
                     </i>
                     <a href="news_detail.html">
-                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers
+                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers discover India's fast bowlers
                     </a>
                   </li>
-                  <li class="mt-1 d-flex bg_hover p-2 px-3">
+                  <li class=" d-flex bg_hover p-2 px-3">
                     <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
                     </i>
                     <a href="news_detail.html">
-                      DP World signs agreement as title partner of delhi capitals women's team in a historic move
-                    </a>
-                  </li>
-                  <li class="d-flex bg_hover p-2 px-3">
-                    <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
-                    </i>
-                    <a href="news_detail.html">
-                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers
-                    </a>
-                  </li>
-                  <li class="d-flex bg_hover p-2 px-3">
-                    <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
-                    </i>
-                    <a href="news_detail.html">
-                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers
-                    </a>
-                  </li>
-                  <li class="d-flex bg_hover p-2 px-3">
-                    <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
-                    </i>
-                    <a href="news_detail.html">
-                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers
+                      DP World signs agreement as title partner of delhi capitals women's team in a historic move discover India's fast bowlers
                     </a>
                   </li>
 
+                  <li class="d-flex bg_hover p-2 px-3">
+                    <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
+                    </i>
+                    <a href="news_detail.html">
+                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers discover India's fast bowlers
+                    </a>
+                  </li>
+                  <li class="d-flex bg_hover p-2 px-3">
+                    <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
+                    </i>
+                    <a href="news_detail.html">
+                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers discover India's fast bowlers
+                    </a>
+                  </li>
+                  <li class="d-flex bg_hover p-2 px-3">
+                    <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
+                    </i>
+                    <a href="news_detail.html">
+                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers discover India's fast bowlers
+                    </a>
+                  </li>
+                  <li class="d-flex bg_hover p-2 px-3">
+                    <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
+                    </i>
+                    <a href="news_detail.html">
+                      MRF has launched its " Ace of Pace" initiative- which aims to discover India's fast bowlers discover India's fast bowlers
+                    </a>
+                  </li>
 
                   <!-- <li class="mt-1 d-flex bg_hover p-2 px-3">
                     <i class="fa fa-chevron-right col_blue me-2 font_10 mt-1">
@@ -5344,7 +5360,7 @@
               <!-- END SCHEDULE Matches - -->
 
               <!-- START On This Day -->
-              <div class="today bg-white rounded_10 pt-3 pb-3 mt-4 border">
+              <!-- <div class="today bg-white rounded_10 pt-3 pb-3 mt-4 border">
                 <b class="font_15 px-3 d-block">
                   On This Day
                   <a class="col_blue float-end font_12" href="news_detail.html">
@@ -5367,7 +5383,7 @@
                     </a>
                   </h5>
                 </div>
-              </div>
+              </div> -->
               <!-- END On This Day -->
             </div>
           </div>
