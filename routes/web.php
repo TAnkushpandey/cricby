@@ -8,6 +8,46 @@ Route::get('/', function () {
 });
 
 
+
+Route::get('/', function () {
+    return view('welcome');
+})->name('home');
+
+Route::get('commentry', function () {
+    return view('commentry');
+})->name('commentry');
+
+Route::get('contact', function () {
+    return view('contact');
+})->name('contact');
+
+Route::get('live', function () {
+    return view('live');
+})->name('live');
+
+Route::get('news_details', function () {
+    return view('news_details');
+})->name('news_details');
+
+Route::get('news', function () {
+    return view('news');
+})->name('news');
+
+Route::get('scorecard', function () {
+    return view('scorecard');
+})->name('scorecard');
+
+Route::get('icc_ranking_men', function () {
+    return view('ranking/icc_ranking_men');
+})->name('icc_ranking_men');
+
+Route::get('icc_ranking_women', function () {
+    return view('ranking/icc_ranking_women');
+})->name('icc_ranking_women');
+
+
+
+
 Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');

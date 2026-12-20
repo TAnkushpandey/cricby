@@ -50,9 +50,20 @@ return [
             'url' => env('DB_URL'),
             'host' => env('DB_HOST', '127.0.0.1'),
             'port' => env('DB_PORT', '3306'),
+            
+            // START LOCALHOST DB and PASSWORD
             'database' => env('DB_DATABASE', 'cricby_db'),
             'username' => env('DB_USERNAME', 'root'),
             'password' => env('DB_PASSWORD', ''),
+            // END LOCALHOST DB and PASSWORD
+
+            // START Server DB and PASSWORD
+            // 'database' => env('DB_DATABASE', 'u286875734_cricbydb'),
+            // 'username' => env('DB_USERNAME', 'u286875734_cricby'),
+            // 'password' => env('DB_PASSWORD', 'Cric@by@987'),
+            // 'unix_socket' => env('DB_SOCKET', ''),
+            // END Server DB and PASSWORD
+
             'unix_socket' => env('DB_SOCKET', ''),
             'charset' => env('DB_CHARSET', 'utf8mb4'),
             'collation' => env('DB_COLLATION', 'utf8mb4_unicode_ci'),
