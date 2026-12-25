@@ -7,6 +7,9 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+// Route::get('ranking', function () {
+//     return view('rankings/ranking');
+// })->name('ranking');
 
 
 Route::get('/', function () {
@@ -22,11 +25,11 @@ Route::get('contact', function () {
 })->name('contact');
 
 Route::get('live', function () {
-    return view('live');
+    return view('livescore');
 })->name('live');
 
 Route::get('news_details', function () {
-    return view('news_details');
+    return view('newsdetails');
 })->name('news_details');
 
 Route::get('news', function () {
@@ -38,11 +41,11 @@ Route::get('scorecard', function () {
 })->name('scorecard');
 
 Route::get('icc_ranking_men', function () {
-    return view('ranking/icc_ranking_men');
+    return view('rankings/icc_ranking_men');
 })->name('icc_ranking_men');
 
 Route::get('icc_ranking_women', function () {
-    return view('ranking/icc_ranking_women');
+    return view('rankings/icc_ranking_women');
 })->name('icc_ranking_women');
 
 

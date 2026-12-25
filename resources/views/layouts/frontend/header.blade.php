@@ -7,6 +7,13 @@
       <meta name="viewport" content="width=device-width, initial-scale=1">
       <title>CricBy</title>
       
+      <!-- Website Favicon -->
+     
+      <!-- <link rel="icon" type="image/png" href="{{ asset('frontend/frontend_cs/image/favicon_new.jpeg') }}" /> -->
+      <!-- <link rel="icon" type="image/png" href="{{ asset('frontend/frontend_cs/image/favicon_new1.png') }}" /> -->
+
+      <link rel="icon" type="image/png" sizes="64x64" href="{{ asset('frontend/frontend_cs/image/favicon.png') }}" />
+
       <link href="{{ asset('frontend/frontend_cs/css/bootstrap.min.css') }}" rel="stylesheet">
       <link href="{{ asset('frontend/frontend_cs/fonts/css/fontawesome.min.css') }}" rel="stylesheet">
       <link href="{{ asset('frontend/frontend_cs/fonts/css/brands.min.css') }}" rel="stylesheet" />
@@ -23,7 +30,8 @@
       <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
       <!-- <link href="css/flag-icons.css" rel="stylesheet"> -->
       <link rel="stylesheet" href="{{ asset('frontend/frontend_cs/css/flag-icons.css') }}">
-      <meta name="google-site-verification" content="N0bQF5nVmB8sxtaHOhnCtkoKBILrRBr5kMdoM5gzGxQ" /><meta name="google-site-verification" content="N0bQF5nVmB8sxtaHOhnCtkoKBILrRBr5kMdoM5gzGxQ" />
+      <meta name="google-site-verification" content="N0bQF5nVmB8sxtaHOhnCtkoKBILrRBr5kMdoM5gzGxQ" />
+      <meta name="google-site-verification" content="N0bQF5nVmB8sxtaHOhnCtkoKBILrRBr5kMdoM5gzGxQ" />
       
    </head>
 
@@ -50,7 +58,8 @@
                <!-- START ye website k logo k liye hai -->
                <a class="d-flex p-2" href="{{ route('home') }}">
                   <b class="fs-4 col_orange ps-1">
-                     <img src="{{ asset('frontend/frontend_cs/image/favicon.png') }}"
+                     
+                     <img src="{{ asset('frontend/frontend_cs/image/websitelogo.png') }}"
                         width="100"
                         height="40"
                         alt="Open CricBy website menu"/>
@@ -71,7 +80,7 @@
                         <!--<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" style="fill: rgb(255 255 255);transform: ;msFilter: ;">-->
                         <!--   <path d="m3.67 16.26.54.53-.62.61a9 9 0 0 0 .84 1.11L18.51 4.42a10.93 10.93 0 0 0-1.1-.83l-.62.61-.53-.53.48-.48A10 10 0 0 0 3.2 16.74zM14.86 5.07l.53.53L14 7l-.53-.53zm-2.79 2.8.52.53-1.39 1.4-.53-.53zm-2.8 2.8.53.53-1.4 1.39-.53-.53zm-2.8 2.79L7 14l-1.4 1.4-.53-.53zm.12 6.95.62-.61.53.53-.48.48A10 10 0 0 0 20.8 7.26l-.47.48-.54-.53.62-.61a9 9 0 0 0-.84-1.11L5.49 19.58a10.93 10.93 0 0 0 1.1.83zM18.4 8.61l.53.53-1.4 1.4L17 10zm-2.8 2.8.53.53-1.4 1.39-.53-.53zm-2.8 2.79.53.53-1.39 1.4-.54-.53zM10 17l.53.53-1.4 1.4-.53-.53z"></path>-->
                         <!--</svg>-->
-                        <img src="{{ asset('frontend/frontend_cs/image/favicon.png') }}" width="60" height="60" alt="Open CricBy website menu"/>
+                        <img src="{{ asset('frontend/frontend_cs/image/websitelogo.png') }}" width="60" height="60" alt="Open CricBy website menu"/>
                         <!--<b class="fs-4 col_orange ps-1">CricBy</b>-->
                      </a>
                     <!--ye mobile view k liye hai -->                 
@@ -186,9 +195,10 @@
                            <img src="{{ asset('frontend/frontend_cs/image/icons-svg/chevron-down.svg') }}"  width="15" height="15" alt="Submenu open/close icon">
                            </a>
                            <ul class="dropdown-menu drop_1 shadow" aria-labelledby="navbarDropdown">
-                               <!--<li><a class="dropdown-item" href="{{ route('icc_ranking_men') }}"> ICC Ranking-Men </a></li>-->
+                               <li><a class="dropdown-item" href="{{ route('icc_ranking_men') }}"> ICC Ranking-Men </a></li>
+                               <li><a class="dropdown-item" href="{{ route('icc_ranking_women') }}"> ICC Ranking-Women </a></li>
                               
-                                <li class="dropdown-submenu dropend">
+                                <!-- <li class="dropdown-submenu dropend">
                                     <a class="dropdown-item dropdown-toggle border-0" href="javascript:void(0);">ICC Ranking-Men 
                                         <img src="{{ asset('frontend/frontend_cs/image/icons-svg/chevron-right.svg') }}" width="15" height="15">
                                     </a>
@@ -207,9 +217,9 @@
                                            <a class="dropdown-item border-0" href="#">Test</a>
                                         </li>
                                     </ul>
-                                </li>
+                                </li> -->
                                 
-                                <li class="dropdown-submenu dropend">
+                                <!-- <li class="dropdown-submenu dropend">
                                     <a class="dropdown-item dropdown-toggle border-0" href="javascript:void(0);">ICC Ranking-Women 
                                         <img src="{{ asset('frontend/frontend_cs/image/icons-svg/chevron-right.svg') }}" width="15" height="15">
                                     </a>
@@ -228,7 +238,7 @@
                                            <a class="dropdown-item border-0" href="#">Test</a>
                                         </li>
                                     </ul>
-                                </li>
+                                </li> -->
                               
                               
                               
