@@ -2,7 +2,7 @@
           <div class="pick row rounded_10 mx-0 border pt-3 pb-3  bg-white mt-4">
             <b class="font_14 px-3">
               Visual Stories
-              <a class="col_blue float-end" href="news_detail.html">
+              <a class="col_blue float-end" href="{{ route('news_details')}}">
                 See all
               </a>
             </b>
@@ -14,11 +14,11 @@
                   <div class="row pick_inner row-cols-3 mx-0">
                     <div class="col px-2">
                       <div class="pick_inner_left">
-                        <a href="news_detail.html">
+                        <a href="{{ route('news_details')}}">
                           <img src="{{ asset('frontend/frontend_cs/image/8.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                         </a>
                         <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                          <a class="text-white" href="news_detail.html">
+                          <a class="text-white" href="{{ route('news_details')}}">
                             Centurion in the history of international cricket?
                             <br>
                             <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -30,11 +30,11 @@
                     </div>
                     <div class="col px-2">
                       <div class="pick_inner_left">
-                        <a href="news_detail.html">
+                        <a href="{{ route('news_details')}}">
                           <img src="{{ asset('frontend/frontend_cs/image/9.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                         </a>
                         <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                          <a class="text-white" href="news_detail.html">
+                          <a class="text-white" href="{{ route('news_details')}}">
                             Centurion in the history of international cricket?
                             <br>
                             <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -46,11 +46,11 @@
                     </div>
                     <div class="col px-2">
                       <div class="pick_inner_left">
-                        <a href="news_detail.html">
+                        <a href="{{ route('news_details')}}">
                           <img src="{{ asset('frontend/frontend_cs/image/10.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                         </a>
                         <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                          <a class="text-white" href="news_detail.html">
+                          <a class="text-white" href="{{ route('news_details')}}">
                             74 the highest on Test debut from No. 9?
                             <br>
                             <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -66,11 +66,11 @@
                   <div class="row pick_inner row-cols-3 mx-0">
                     <div class="col px-2">
                       <div class="pick_inner_left">
-                        <a href="news_detail.html">
+                        <a href="{{ route('news_details')}}">
                           <img src="{{ asset('frontend/frontend_cs/image/11.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                         </a>
                         <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                          <a class="text-white" href="news_detail.html">
+                          <a class="text-white" href="{{ route('news_details')}}">
                             Centurion in the history of international cricket?
                             <br>
                             <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -82,11 +82,11 @@
                     </div>
                     <div class="col px-2">
                       <div class="pick_inner_left">
-                        <a href="news_detail.html">
+                        <a href="{{ route('news_details')}}">
                           <img src="{{ asset('frontend/frontend_cs/image/12.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                         </a>
                         <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                          <a class="text-white" href="news_detail.html">
+                          <a class="text-white" href="{{ route('news_details')}}">
                             Centurion in the history of international cricket?
                             <br>
                             <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -98,11 +98,11 @@
                     </div>
                     <div class="col px-2">
                       <div class="pick_inner_left">
-                        <a href="news_detail.html">
+                        <a href="{{ route('news_details')}}">
                           <img src="{{ asset('frontend/frontend_cs/image/13.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                         </a>
                         <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                          <a class="text-white" href="news_detail.html">
+                          <a class="text-white" href="{{ route('news_details')}}">
                             74 the highest on Test debut from No. 9?
                             <br>
                             <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -121,11 +121,11 @@
               <div class="d-flex scroll-container">
                 <div class="col px-2">
                   <div class="pick_inner_left">
-                    <a href="news_detail.html">
+                    <a href="{{ route('news_details')}}">
                       <img src="{{ asset('frontend/frontend_cs/image/8.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                     </a>
                     <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                      <a class="text-white" href="news_detail.html">
+                      <a class="text-white" href="{{ route('news_details')}}">
                         Centurion in the history of international cricket?
                         <br>
                         <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -137,11 +137,11 @@
                 </div>
                 <div class="col px-2">
                   <div class="pick_inner_left">
-                    <a href="news_detail.html">
+                    <a href="{{ route('news_details')}}">
                       <img src="{{ asset('frontend/frontend_cs/image/9.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                     </a>
                     <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                      <a class="text-white" href="news_detail.html">
+                      <a class="text-white" href="{{ route('news_details')}}">
                         Centurion in the history of international cricket?
                         <br>
                         <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -153,11 +153,11 @@
                 </div>
                 <div class="col px-2">
                   <div class="pick_inner_left">
-                    <a href="news_detail.html">
+                    <a href="{{ route('news_details')}}">
                       <img src="{{ asset('frontend/frontend_cs/image/10.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                     </a>
                     <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                      <a class="text-white" href="news_detail.html">
+                      <a class="text-white" href="{{ route('news_details')}}">
                         74 the highest on Test debut from No. 9?
                         <br>
                         <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -169,11 +169,11 @@
                 </div>
                 <div class="col px-2">
                   <div class="pick_inner_left">
-                    <a href="news_detail.html">
+                    <a href="{{ route('news_details')}}">
                       <img src="{{ asset('frontend/frontend_cs/image/11.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                     </a>
                     <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                      <a class="text-white" href="news_detail.html">
+                      <a class="text-white" href="{{ route('news_details')}}">
                         Centurion in the history of international cricket?
                         <br>
                         <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -185,11 +185,11 @@
                 </div>
                 <div class="col px-2">
                   <div class="pick_inner_left">
-                    <a href="news_detail.html">
+                    <a href="{{ route('news_details')}}">
                       <img src="{{ asset('frontend/frontend_cs/image/12.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                     </a>
                     <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                      <a class="text-white" href="news_detail.html">
+                      <a class="text-white" href="{{ route('news_details')}}">
                         Centurion in the history of international cricket?
                         <br>
                         <span class="font_12 text-white-50 fw-normal d-block mt-2">
@@ -201,11 +201,11 @@
                 </div>
                 <div class="col px-2">
                   <div class="pick_inner_left">
-                    <a href="news_detail.html">
+                    <a href="{{ route('news_details')}}">
                       <img src="{{ asset('frontend/frontend_cs/image/13.jpg') }}" alt="abc" class="img-fluid rounded_top rounded-bottom-0">
                     </a>
                     <h5 class="bg-black p-3 rounded_bottom fs-6 mb-0">
-                      <a class="text-white" href="news_detail.html">
+                      <a class="text-white" href="{{ route('news_details')}}">
                         74 the highest on Test debut from No. 9?
                         <br>
                         <span class="font_12 text-white-50 fw-normal d-block mt-2">
